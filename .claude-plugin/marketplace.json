@@ -41,7 +41,7 @@
         "source": "github",
         "repo": "LaBiOmicS/metodologia-cientifica"
       },
-      "description": "Scientific methodology specialist: from topic to study design, with a script-checked alignment matrix (problem, question, objectives, hypotheses, variables, data collection, analysis), a catalogue of study designs, threats to validity and reporting guidelines. Portuguese, ABNT by default."
+      "description": "Scientific methodology specialist: from topic to a frozen study plan, with a script-checked alignment matrix (problem, question, objectives, hypotheses, variables, sample, data collection, analysis), a catalogue of study designs, threats to validity and reporting guidelines, script-checked sample size, statistical or qualitative analysis plan, Brazilian research ethics (CEP/CEUA, informed consent, LGPD, data management plan) and hash-frozen preregistration (OSF, AsPredicted, PROSPERO, ReBEC). Portuguese, ABNT by default."
     },
     {
       "name": "veterinary-clinical-trials",
